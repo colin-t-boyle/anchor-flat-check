@@ -1,0 +1,7 @@
+.DS_Store
+.env.local
+.mypy_cache/
+.obsidian/workspace.json
+*.bak
+coverage/
+Thumbs.db
