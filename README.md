@@ -1,0 +1,1 @@
+Reads a gzipped log of YAML anchor definitions and verifies flat pivot keys, reporting failures on stderr with a nonzero exit code while honoring NO_COLOR.
